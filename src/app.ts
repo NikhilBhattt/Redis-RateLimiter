@@ -1,13 +1,13 @@
 import express from "express";
 import type { Request, Response } from "express";
-import getProducts from "./data/getProducts.ts";
 import { client, connectRedis } from "./utils/redis.ts";
 import { redisRateLimiter } from "./middleware/redisRateLimiter.ts";
 
-import type { ProductType } from "./types/product.type.ts";
+import { getProducts } from "./data/getProducts.ts";
+import type { ProductType } from "./data/getProducts.ts";
+
 
 await connectRedis();
-
 
 const app: express.Application = express();
 

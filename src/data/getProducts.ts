@@ -1,6 +1,9 @@
-import type { ProductType } from "../types/product.type.js";
+export type ProductType = {
+  id: number;
+  name: string;
+};
 
-async function getProducts(): Promise<ProductType[]> {
+export async function getProducts(): Promise<ProductType[]> {
   const products: ProductType[] = [
     { id: 1, name: "Product 1" },
     { id: 2, name: "Product 2" },
@@ -11,5 +14,3 @@ async function getProducts(): Promise<ProductType[]> {
 
   return products;
 }
-
-export default getProducts;
