@@ -37,7 +37,7 @@ npm install
 ## Run
 
 ```bash
-npm run nodemon
+npm run dev
 ```
 
 Or run directly with `ts-node`:
